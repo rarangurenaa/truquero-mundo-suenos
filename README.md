@@ -21,12 +21,6 @@ Entre sueño y sueño también hay vida despierta: la casa, la universidad, las 
 - 🦘 **Niveles de plataformas**: saltos, dash, pinchos y bancos para descansar.
 - 🍺 **Pubs, tiendas, logros** y muchas tonterías escondidas.
 
-## Capturas
-
-<p align="center">
-  <img src="capturas.png" alt="Capturas del juego" width="100%">
-</p>
-
 ## Cómo descargarlo
 
 Entra en **Releases** (a la derecha de esta página) y descarga el archivo de tu sistema.
