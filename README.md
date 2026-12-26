@@ -12,7 +12,7 @@
 
 Una noche, Truquero se queda dormido y aparece en el **Limbo**: un pasillo flotante lleno de puertas de colores. Detrás de cada una hay un sueño suyo de verdad, contado tal y como lo soñó, con sus amigos, su familia y Tigrito.
 
-Para despertar tiene que recorrer todos los sueños: congas en un pub cristiano, platos que no caben, plátanos, alcantarillas, autobuses, invasiones y unas cuantas cosas más que mejor descubrir jugando. Al final de todo le espera **la Pesadilla**.
+Para despertar tiene que recorrer todos los sueños: congas en un pub cristiano, platos que no caben, plátanos, alcantarillas, autobuses, invasiones y unas cuantas cosas más que mejor descubrir jugando.
 
 Entre sueño y sueño también hay vida despierta: la casa, la universidad, las cenas en familia...
 
