@@ -1,6 +1,31 @@
-# Truquero y el Mundo de los Sueños
+<p align="center">
+  <img src="portada.png" alt="Truquero y el Mundo de los Sueños" width="640">
+</p>
 
-Un videojuego hecho a partir de tus sueños. ¡Feliz 21 cumpleaños!
+<h1 align="center">Truquero y el Mundo de los Sueños</h1>
+
+<p align="center"><b>Un videojuego hecho a partir de tus sueños. ¡Feliz 21 cumpleaños!</b> 🎂</p>
+
+---
+
+## De qué va
+
+Una noche, Truquero se queda dormido y aparece en el **Limbo**: un pasillo flotante lleno de puertas de colores. Detrás de cada una hay un sueño suyo de verdad, contado tal y como lo soñó, con sus amigos, su familia y Tigrito.
+
+Para despertar tiene que recorrer todos los sueños: congas en un pub cristiano, platos que no caben, plátanos, alcantarillas, autobuses, invasiones y unas cuantas cosas más que mejor descubrir jugando. Al final de todo le espera **la Pesadilla**.
+
+Entre sueño y sueño también hay vida despierta: la casa, la universidad, las cenas en familia...
+
+- 🗺️ **Exploración** con vista desde arriba: habla con todo el mundo, busca objetos y secretos.
+- ❤️ **Combates por turnos con esquivas**: esquiva los ataques moviendo el corazón. A casi todos los enemigos se les puede **perdonar** en lugar de pegarles.
+- 🦘 **Niveles de plataformas**: saltos, dash, pinchos y bancos para descansar.
+- 🍺 **Pubs, tiendas, logros** y muchas tonterías escondidas.
+
+## Capturas
+
+<p align="center">
+  <img src="capturas.png" alt="Capturas del juego" width="100%">
+</p>
 
 ## Cómo descargarlo
 
@@ -21,10 +46,16 @@ Entra en **Releases** (a la derecha de esta página) y descarga el archivo de tu
 
 ## Controles
 
-- Flechas: moverse
-- Z, Intro o Espacio: aceptar y hablar (en las plataformas: saltar)
-- X: cancelar (en las plataformas: atacar)
-- Mayús: correr
-- C: menú (en las plataformas: dash)
-- Esc: pausa
-- F11: pantalla completa
+| Tecla | En el mundo | En las plataformas |
+|---|---|---|
+| Flechas | Moverse | Moverse |
+| Z / Intro / Espacio | Aceptar y hablar | Saltar |
+| X | Cancelar | Atacar |
+| C | Menú | Dash |
+| Mayús | Correr | — |
+| Esc | Pausa | Pausa |
+| F11 | Pantalla completa | Pantalla completa |
+
+---
+
+<p align="center">Hecho con mucho cariño 💜</p>
